@@ -25,3 +25,9 @@ npm run build && npm run verify
 ```
 
 Tested on 28 November 2026: the rebuild was identical, file for file, to the published site, and all 54 checks passed.
+
+## Sister projects
+
+Also public record:
+- [africanstandards](https://github.com/funkyfreedom/africanstandards) and [achpr-sources](https://github.com/funkyfreedom/achpr-sources): African Standards, africanstandards.org
+- [interamerican-sources](https://github.com/funkyfreedom/interamerican-sources): Africamericas, africamericas.org
